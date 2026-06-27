@@ -1,0 +1,10 @@
+[project]
+name = "blackstone-chef"
+version = "0.1.0"
+description = "CLI tool that generates Blackstone griddle recipes from ingredients using Azure OpenAI"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=2.44.0",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.14.2",
+]
